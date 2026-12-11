@@ -10,11 +10,11 @@ Ik studeerde bedrijfskunde aan de Universiteit van Amsterdam en arbeids- en orga
 
 ## Hoe ik hier kwam
 
-Zorg bestaat voor een groot deel uit gegevens die worden vastgelegd, gelezen en doorgegeven. Het is nog niet zo lang geleden dat een patiënt die naar een ander ziekenhuis werd verwezen, zijn eigen scans op een cd-rom meenam, waarna de ontvangende arts maar moest hopen dat de schijf te openen was. Aan gegevens geen gebrek; wel aan een weg waarlangs ze konden reizen, anders dan in de jaszak van de patiënt. Daarom heb ik weinig op met het idee dat de beschikbaarheid van gegevens en de koppeling tussen systemen slechts een zaak voor de ICT-afdeling is.
+Zorg bestaat voor een groot deel uit gegevens die worden vastgelegd, gelezen en doorgegeven. Het is nog niet zo lang geleden dat een patiënt die naar een ander ziekenhuis werd verwezen, haar eigen scans op een cd-rom meenam, waarna de ontvangende arts maar moest hopen dat de schijf te openen was. Aan gegevens geen gebrek; wel aan een weg waarlangs ze konden reizen, anders dan in de jaszak van de patiënt. Daarom heb ik weinig op met het idee dat de beschikbaarheid van gegevens en de koppeling tussen systemen slechts een zaak voor de ICT-afdeling is.
 
-Wat mij in dit vak houdt, is eerder een belangstelling voor mensen dan voor systemen: voor de manier waarop zij zich verhouden tot de wereld om hen heen, en voor wat er met die verhouding gebeurt nu zoveel ervan in gegevens wordt vastgelegd. Wie die gegevens vastlegt, en ten behoeve van wie, is een vraag die overal speelt, maar nergens zo dringend als in de zorg. Gezondheid is immers de stille voorwaarde voor vrijwel al het andere wat een mens zich voorneemt, en wie ziek is, vindt het tamelijk akelig te horen dat zijn dossier helaas ergens anders ligt.
+Wat mij in dit vak houdt, is eerder een belangstelling voor mensen dan voor systemen: voor de manier waarop zij zich verhouden tot de wereld om hen heen, en voor wat er met die verhouding gebeurt nu zoveel ervan in gegevens wordt vastgelegd. Wie die gegevens vastlegt, en ten behoeve van wie, is een vraag die overal speelt, maar nergens zo dringend als in de zorg. Gezondheid is immers de stille voorwaarde voor vrijwel al het andere wat een mens zich voorneemt, en wie ziek is, vindt het tamelijk akelig te horen dat haar dossier helaas ergens anders ligt.
 
-Dat ik meestal bij de organisatie begin, komt door mijn opleidingen. In een organisatie wordt bepaald wat een zorgverlener op zijn scherm ziet op het moment dat het ertoe doet, en daarmee wat een patiënt aan zorg krijgt.
+Dat ik meestal bij de organisatie begin, komt door mijn opleidingen. In een organisatie wordt bepaald wat een zorgverlener op haar scherm ziet op het moment dat het ertoe doet, en daarmee wat een patiënt aan zorg krijgt.
 
 ## Waarover ik schrijf
 
