@@ -13,15 +13,9 @@ Het Nederlandse debat over gezondheidsdata draait om de risico's van gebruik. De
 
 Ik pleit voor een debat dat verantwoorde benutting even serieus neemt als risicomijding. Misbruik voorkom je met goed beleid, heldere sturing en toezicht op het gebruik. Afscherming beschermt burgers daar slecht tegen, en onthoudt hun de opbrengst van goede gegevens.
 
-Dat geldt ook voor instemming. Een handtekening in de spreekkamer, of een vinkje in een portaal, voelt als zeggenschap. Maar wie instemt met iets wat hij niet kan overzien, heeft niet meer controle gekregen, alleen meer verantwoordelijkheid. Instemming legt de last bij degene die er het minst van weet. Waarborgen leggen die last waar ze hoort: bij organisaties die gegevens gebruiken, bij toezichthouders en bij de wet. Ze werken bovendien ook voor wie nooit iets tekent.
+Dat geldt ook voor instemming. Een handtekening in de spreekkamer, of een vinkje in een portaal, voelt als zeggenschap. Maar wie instemt met iets wat zij niet kan overzien, heeft niet meer controle gekregen, alleen meer verantwoordelijkheid. Instemming legt de last bij degene die er het minst van weet. Waarborgen leggen die last waar ze hoort: bij organisaties die gegevens gebruiken, bij toezichthouders en bij de wet. Ze werken bovendien ook voor wie nooit iets tekent. Bij die waarborgen hoort openheid, als plicht van wie gegevens gebruikt: vastleggen wie ze heeft ingezien en met welk doel, zodat de toezichthouder dat kan controleren en de burger het kan nagaan wanneer zij dat wil, zonder dat haar bescherming afhangt van de vraag of zij ooit kijkt.
 
 Instemming blijft daarmee wel nodig waar het om een echte keuze gaat. Maar ze is een aanvulling op sterke waarborgen en geen vervanging ervan.
-
-## De burger in het stelsel
-
-Een stelsel dat gegevens beter beschikbaar maakt, is alleen aanvaardbaar als burgers kunnen zien wat er met hun gegevens gebeurt. De EHDS-verordening geeft hun daarvoor drie handvatten: [inzage in de eigen gegevens (artikel 3), een overzicht van wie die gegevens heeft ingezien (artikel 9) en, onder voorwaarden, een recht om bezwaar te maken (artikelen 10 en 71)](https://eur-lex.europa.eu/eli/reg/2025/327/oj). Bij gebruik voor de zorg zelf is bezwaar een keuze van lidstaten. Bij hergebruik voor onderzoek en beleid geldt het als recht, met beperkte uitzonderingen.
-
-De vraag is niet óf burgers die rechten hebben, maar of ze die kunnen gebruiken. Een toegangslog waar niemand in kijkt, of een bezwaarprocedure die u moet kennen om haar te vinden, beschermt niemand. Het stelsel moet dus zo worden ingericht dat inzage gewoon is en bezwaar een reële keuze blijft.
 
 ## Een stelsel dat werkt
 
@@ -30,5 +24,5 @@ Een gezondheidsinformatiestelsel functioneert wanneer:
 1. de juiste gegevens beschikbaar zijn op het moment van zorg;
 2. gegevens één keer worden vastgelegd en voor meerdere doelen worden hergebruikt;
 3. onderzoekers binnen een redelijke termijn en onder heldere voorwaarden toegang krijgen;
-4. burgers kunnen zien wie hun gegevens gebruikt, en kunnen ingrijpen;
+4. wie gegevens gebruikt, daarover verantwoording aflegt, controleerbaar voor toezicht en burger;
 5. de administratieve last voor zorgverleners aantoonbaar daalt.
