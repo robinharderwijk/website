@@ -1,0 +1,16 @@
+# Open vragen over het gezondheidsinformatiestelsel en de EHDS.
+# Elke vraag heeft een toelichting en bronnen, in NL en EN.
+# Zolang er alleen plaatshouders staan, is de pagina niet gelinkt en staat ze op noindex.
+# Verwijder 'placeholder = true' bij een echte vraag.
+
+[[item]]
+placeholder = true
+question_nl = "Plaatshouder: welke vraag moet de lezer eerst bezighouden?"
+note_nl = """Hier komt een korte toelichting van een alinea of twee: waarom de vraag open is, wat er wel en niet over bekend is en waar het meningsverschil zit. Geen standpunt van het ministerie, wel een eerlijke afweging."""
+question_en = "Placeholder: which question should occupy the reader first?"
+note_en = """A short explanation of a paragraph or two goes here: why the question is open, what is and is not known, and where the disagreement lies. Not a ministerial position, but an honest weighing of the arguments."""
+
+[[item.sources]]
+title = "Verordening (EU) 2025/327 (European Health Data Space)"
+title_en = "Regulation (EU) 2025/327 (European Health Data Space)"
+url = "https://eur-lex.europa.eu/eli/reg/2025/327/oj"

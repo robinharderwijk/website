@@ -1,0 +1,17 @@
+# Publicaties en optredens buiten deze site, nieuwste bovenaan.
+# Voorbeeld van een item:
+#
+# [[item]]
+# date = 2027-03-26
+# kind = "artikel"          # artikel, lezing, panel of gastcollege
+# title = "Titel van het stuk of de lezing"
+# venue = "iBestuur"
+# url = "https://..."
+# lang = "nl"               # nl of en: taal van het stuk zelf
+
+[[item]]
+date = 2026-12-01
+kind = "artikel"
+title = "Lorem ipsum dolor sit amet"
+venue = "Consectetur adipiscing"
+lang = "nl"

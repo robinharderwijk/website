@@ -1,0 +1,15 @@
+# Instellingen voor de site van Robin Harderwijk Clarence.
+# Na een wijziging: python3 build.py
+
+name = "Robin Harderwijk Clarence"
+base_url = "https://robinharderwijk.nl"
+domain = "robinharderwijk.nl"
+
+# Link naar het LinkedIn-profiel. Leeg = niet tonen.
+linkedin = "https://www.linkedin.com/in/robinharderwijk/"
+
+# Toegangssleutel van Web3Forms voor het contactformulier. Leeg = formulier uit.
+web3forms_key = "3bca7b39-3ad8-43aa-894e-7b2e66a49ceb"
+
+# Portretfoto in static/img/. Leeg = monogram.
+portrait = "portret.jpg"
