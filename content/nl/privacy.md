@@ -12,7 +12,7 @@ Kiest u met de knop in de kop voor een licht of donker thema, dan onthoudt uw ei
 
 ## Het contactformulier
 
-Als u het contactformulier gebruikt, worden uw naam, uw e-mailadres en uw bericht via de dienst Web3Forms naar mij doorgestuurd. Ik gebruik die gegevens alleen om uw bericht te beantwoorden en bewaar ze niet langer dan daarvoor nodig is. Ter bescherming tegen spam laadt het formulier een controle van hCaptcha. Web3Forms en hCaptcha verwerken daarbij gegevens volgens hun eigen privacyverklaringen: [Web3Forms](https://web3forms.com/privacy) en [hCaptcha](https://www.hcaptcha.com/privacy).
+Als u het contactformulier gebruikt, worden uw naam, uw e-mailadres en uw bericht via de dienst Web3Forms naar mij doorgestuurd. Ik gebruik die gegevens alleen om uw bericht te beantwoorden. Web3Forms bewaart het bericht ten hoogste zeven dagen en verwijdert het daarna automatisch. Het bericht komt ook in mijn e-mail terecht; dat bewaar ik zolang als nodig is om het te beantwoorden. Ter bescherming tegen spam laadt het formulier een controle van hCaptcha. Web3Forms en hCaptcha verwerken daarbij gegevens volgens hun eigen privacyverklaringen: [Web3Forms](https://web3forms.com/privacy) en [hCaptcha](https://www.hcaptcha.com/privacy).
 
 ## Uw rechten
 

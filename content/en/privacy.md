@@ -12,7 +12,7 @@ If you choose a light or dark theme with the button at the top of the page, your
 
 ## The contact form
 
-If you use the contact form, your name, email address and message reach me through the Web3Forms service. I use these details only to answer your message, and I keep them no longer than that requires. To guard against spam, the form loads a check from hCaptcha. Web3Forms and hCaptcha process data under their own privacy policies: [Web3Forms](https://web3forms.com/privacy) and [hCaptcha](https://www.hcaptcha.com/privacy).
+If you use the contact form, your name, email address and message reach me through the Web3Forms service. I use these details only to answer your message. Web3Forms keeps the message for at most seven days and then deletes it automatically. A copy also reaches my email, where I keep it only as long as I need to reply. To guard against spam, the form loads a check from hCaptcha. Web3Forms and hCaptcha process data under their own privacy policies: [Web3Forms](https://web3forms.com/privacy) and [hCaptcha](https://www.hcaptcha.com/privacy).
 
 ## Your rights
 
