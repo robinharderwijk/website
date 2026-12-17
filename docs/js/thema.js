@@ -65,7 +65,10 @@
     close.textContent = "×";
     close.addEventListener("click", function () { toggle(a); a.focus(); });
     pop.appendChild(close);
-    a.parentNode.insertAdjacentElement("afterend", pop);
+    var host = a.closest(".essay") || a.parentNode;
+    host.appendChild(pop);
+    var h = host.getBoundingClientRect(), r = a.getBoundingClientRect();
+    pop.style.top = (r.bottom - h.top + 8) + "px";
     a.setAttribute("aria-controls", id);
     a.setAttribute("aria-expanded", "true");
   }
@@ -87,6 +90,7 @@
     var box = el && el.closest && el.closest("details");
     if (box && !box.open) { box.open = true; el.scrollIntoView(); }
   }
+  window.addEventListener("resize", function () { closeAll(); });
   window.addEventListener("hashchange", function () { openFor(location.hash); });
   if (document.readyState !== "loading") openFor(location.hash);
   else document.addEventListener("DOMContentLoaded", function () { openFor(location.hash); });

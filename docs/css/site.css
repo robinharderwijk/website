@@ -346,7 +346,8 @@ form.contact button:hover { filter: brightness(1.12); }
 :target { scroll-margin-top: 1.5rem; }
 .fn-ref a[aria-expanded="true"] { background: var(--accent); color: var(--paper, #faf7f2); border-radius: 2px; }
 .fn-pop {
-  display: block; position: relative; margin: .7rem 0 .9rem; padding: .75rem 2.4rem .8rem 1rem;
+  display: block; position: absolute; left: 0; right: 0; z-index: 5; margin: 0; padding: .75rem 2.4rem .8rem 1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
   border-left: 3px solid var(--ornament); background: var(--accent-soft);
   font-size: .92rem; line-height: 1.5;
 }
@@ -361,3 +362,4 @@ form.contact button:hover { filter: brightness(1.12); }
   .fn-ref a[aria-expanded="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
 }
 @media print { .fn-pop { display: none; } }
+.essay { position: relative; }
