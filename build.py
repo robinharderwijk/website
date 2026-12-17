@@ -207,9 +207,24 @@ def split_article(body, lang):
     src = re.sub(r"\A\*\*(Bronnen|Sources)\*\*\s*", "", parts[1]) if len(parts) > 1 else ""
     notes = []
 
+    # 0. werknotities weg; markdown-voetnoten ([^1] met "[^1]: tekst") omzetten
+    main = re.split(r"\n##\s+(?:Werknotities|Working notes)[^\n]*\n", main, maxsplit=1)[0]
+    mm = re.split(r"\n(?:---\n+)?##\s+(?:Noten|Notes)\s*\n", main, maxsplit=1)
+    md_defs = {}
+    if len(mm) == 2:
+        main = mm[0].rstrip()
+        for line in mm[1].splitlines():
+            d = re.match(r"\[\^(\d+)\]:\s*(.*)", line)
+            if d:
+                md_defs[d.group(1)] = re.sub(
+                    r"(?<![<(\[])(https?://[^\s<>]+?)(?=[.,;)]*(?:\s|$))", r"<\1>", d.group(2))
+
     def marker(note):
         notes.append(note)
         return f"FNREF{len(notes)}FNEND"
+
+    if md_defs:
+        main = re.sub(r"\[\^(\d+)\]", lambda m: marker(md_defs[m.group(1)]), main)
 
     # 1. verwijzingen tussen haakjes (haakjes binnen links tellen mee)
     out, i = [], 0
