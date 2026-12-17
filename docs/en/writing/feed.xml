@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel>
 <title>Robin Harderwijk Clarence – writing</title>
-<link>https://robinharderwijk.nl/en/</link>
+<link>https://robinharderwijk.nl/en/writing/</link>
 <description>Essays and analyses on health data, the European Health Data Space and the institutions that have to make that data usable.</description>
 <language>en</language>
-
+<item>
+<title>What the European Health Data Space is for</title>
+<link>https://robinharderwijk.nl/en/writing/what-the-ehds-is-for/</link>
+<guid>https://robinharderwijk.nl/en/writing/what-the-ehds-is-for/</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+<description>What the European Health Data Space sets out to do, what it changes for citizens, health professionals and researchers, and what it asks of health organisations.</description>
+</item>
 </channel></rss>

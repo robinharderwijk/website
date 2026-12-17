@@ -64,6 +64,7 @@ T = {
         "aside": "Verder",
         "theme_dark": "Donkere weergave", "theme_light": "Lichte weergave",
         "sources": "Bronnen",
+        "refs": "Verwijzingen en bronnen",
         "q_placeholder": "Plaatshouder: deze vraag wordt samen met Robin geschreven. Hij laat zien hoe een vraag, toelichting en bronnen eruit komen te zien.",
         "q_closing": "Mist u een vraag, of beantwoordt u een van deze vragen anders dan ik? Laat het mij weten via het [contactformulier](/contact/). Uw reactie helpt bij het opstellen van de volgende lijst.",
     },
@@ -97,6 +98,7 @@ T = {
         "aside": "Elsewhere",
         "theme_dark": "Dark mode", "theme_light": "Light mode",
         "sources": "Sources",
+        "refs": "References and sources",
         "q_placeholder": "Placeholder: this question will be written together with Robin. It shows how a question, its explanation and its sources will look.",
         "q_closing": "Is a question missing, or do you answer one of these differently? Please tell me through the [contact form](/en/contact/). Your reply will help shape the next list.",
     },
@@ -175,6 +177,51 @@ HIDDEN = set() if HAS_WRITING else {"writing"}
 QUESTIONS = tomllib.loads((ROOT / "content" / "questions.toml").read_text(encoding="utf-8")).get("item", [])
 HAS_QUESTIONS = any(not q.get("placeholder") for q in QUESTIONS)
 UNLISTED = set() if HAS_QUESTIONS else {"questions"}
+
+
+def split_article(body):
+    """Haalt links en bronnenlijst uit de lopende tekst.
+
+    Inline links naar externe pagina's worden gewone tekst; ze komen, net als de
+    bronnenlijst aan het slot, in één uitklapvakje onder het artikel.
+    Geeft (tekst, [(label, href)], bronnen_markdown) terug."""
+    body = re.sub(r"\A\s*# .*\n", "", body)
+    parts = re.split(r"\n---\n+(?=\*\*(?:Bronnen|Sources)\*\*)", body, maxsplit=1)
+    main = parts[0]
+    src = re.sub(r"\A\*\*(Bronnen|Sources)\*\*\s*", "", parts[1]) if len(parts) > 1 else ""
+    refs, seen = [], set()
+
+    def repl(m):
+        label, href = m.group(1), m.group(2)
+        if href.startswith("http") and href not in seen:
+            seen.add(href)
+            refs.append((label, href))
+        return label if href.startswith("http") else m.group(0)
+
+    main = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", repl, main)
+    return main.rstrip() + "\n", refs, src.strip()
+
+
+def refs_box(refs, src, lang):
+    if not refs and not src:
+        return ""
+    t = T[lang]
+    out = [f'<details class="refs"><summary>{t["refs"]}</summary><div class="refs-body">']
+    if src:
+        out.append(md(re.sub(r'(?<![<(])(https?://\S+)', r'<\1>', src)))
+    if refs:
+        names = {"nl": ("Overweging", "Artikel", "Verordening (EU) 2025/327"),
+                 "en": ("Recital", "Article", "Regulation (EU) 2025/327")}[lang]
+
+        def label(l, h):
+            m = re.search(r"#(rct|art)_(\d+)$", h)
+            if m:
+                return f"{names[0] if m.group(1) == 'rct' else names[1]} {m.group(2)}"
+            return names[2] if "eur-lex" in h else l[0].upper() + l[1:]
+        items = "".join(f'<li><a href="{esc(h)}">{esc(label(l, h))}</a></li>' for l, h in refs)
+        out.append(f'<ul class="refs-links">{items}</ul>')
+    out.append("</div></details>")
+    return "".join(out)
 
 
 def article_counterpart(art, lang):
@@ -446,7 +493,8 @@ def build_writing(lang):
     <h1>{esc(a['title'])}</h1>
     <p class="byline">Robin Harderwijk Clarence · <time datetime="{a['date'].isoformat()}">{fmt_date(a['date'], lang)}</time></p>
   </header>
-  {md(a['body'])}
+  {md(split_article(a['body'])[0])}
+  {refs_box(*split_article(a['body'])[1:], lang)}
   <p class="more"><a href="{url(path)}">← {t['back']}</a></p>
 </article>
 </div>"""
