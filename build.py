@@ -64,7 +64,7 @@ T = {
         "aside": "Verder",
         "theme_dark": "Donkere weergave", "theme_light": "Lichte weergave",
         "sources": "Bronnen",
-        "refs": "Verwijzingen en bronnen",
+        "refs": "Noten en bronnen", "notes": "Noten", "note": "Noot", "back_to_text": "Terug naar de tekst bij noot",
         "q_placeholder": "Plaatshouder: deze vraag wordt samen met Robin geschreven. Hij laat zien hoe een vraag, toelichting en bronnen eruit komen te zien.",
         "q_closing": "Mist u een vraag, of beantwoordt u een van deze vragen anders dan ik? Laat het mij weten via het [contactformulier](/contact/). Uw reactie helpt bij het opstellen van de volgende lijst.",
     },
@@ -98,7 +98,7 @@ T = {
         "aside": "Elsewhere",
         "theme_dark": "Dark mode", "theme_light": "Light mode",
         "sources": "Sources",
-        "refs": "References and sources",
+        "refs": "Notes and sources", "notes": "Notes", "note": "Note", "back_to_text": "Back to the text at note",
         "q_placeholder": "Placeholder: this question will be written together with Robin. It shows how a question, its explanation and its sources will look.",
         "q_closing": "Is a question missing, or do you answer one of these differently? Please tell me through the [contact form](/en/contact/). Your reply will help shape the next list.",
     },
@@ -170,7 +170,9 @@ def load_articles(lang):
 ARTICLES = {lang: load_articles(lang) for lang in T}
 # Artikelen en Publicaties verschijnen pas zodra er een eerste essay staat.
 HAS_WRITING = any(ARTICLES[l] for l in T)
-HIDDEN = set() if HAS_WRITING else {"writing"}
+PUBLICATIONS = tomllib.loads((ROOT / "content" / "publications.toml").read_text(encoding="utf-8")).get("item", [])
+# Publicaties en optredens verschijnen pas zodra er een eerste echte vermelding is.
+HIDDEN = (set() if HAS_WRITING else {"writing"}) | (set() if PUBLICATIONS else {"publications"})
 
 # Vragen: zolang er alleen plaatshouders staan, bestaat de pagina wel, maar is ze
 # niet gelinkt in het menu of de sitemap en staat ze op noindex.
@@ -179,47 +181,99 @@ HAS_QUESTIONS = any(not q.get("placeholder") for q in QUESTIONS)
 UNLISTED = set() if HAS_QUESTIONS else {"questions"}
 
 
-def split_article(body):
-    """Haalt links en bronnenlijst uit de lopende tekst.
+LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 
-    Inline links naar externe pagina's worden gewone tekst; ze komen, net als de
-    bronnenlijst aan het slot, in één uitklapvakje onder het artikel.
-    Geeft (tekst, [(label, href)], bronnen_markdown) terug."""
+
+def ref_label(label, href, lang):
+    """Korte naam voor een EUR-Lex-anker: Artikel 3, Overweging 7."""
+    names = {"nl": ("Overweging", "Artikel"), "en": ("Recital", "Article")}[lang]
+    m = re.search(r"#(rct|art)_(\d+)$", href)
+    if m:
+        return f"{names[0] if m.group(1) == 'rct' else names[1]} {m.group(2)}"
+    return label
+
+
+def split_article(body, lang):
+    """Zet verwijzingen in de lopende tekst om in genummerde voetnoten.
+
+    Een verwijzing tussen haakjes met een externe link, zoals "(artikel 5)",
+    wordt een voetnootcijfer; de tekst tussen de haakjes komt in de voetnoot.
+    Een losse externe link in een zin wordt gewone tekst met een voetnootcijfer.
+    De bronnenlijst na "---" en "**Bronnen**" gaat apart mee.
+    Geeft (tekst, [voetnoot_markdown], bronnen_markdown) terug."""
     body = re.sub(r"\A\s*# .*\n", "", body)
     parts = re.split(r"\n---\n+(?=\*\*(?:Bronnen|Sources)\*\*)", body, maxsplit=1)
     main = parts[0]
     src = re.sub(r"\A\*\*(Bronnen|Sources)\*\*\s*", "", parts[1]) if len(parts) > 1 else ""
-    refs, seen = [], set()
+    notes = []
 
+    def marker(note):
+        notes.append(note)
+        return f"FNREF{len(notes)}FNEND"
+
+    # 1. verwijzingen tussen haakjes (haakjes binnen links tellen mee)
+    out, i = [], 0
+    while i < len(main):
+        if main[i] == "(" and (i == 0 or main[i - 1] != "]"):
+            depth, j = 0, i
+            while j < len(main):
+                depth += {"(": 1, ")": -1}.get(main[j], 0)
+                if depth == 0:
+                    break
+                j += 1
+            inner = main[i + 1:j]
+            if j < len(main) and LINK_RE.search(inner):
+                while out and out[-1] == " ":
+                    out.pop()
+                k = 1 if inner.startswith("[") else 0
+                out.append(marker(inner[:k] + inner[k].upper() + inner[k + 1:]))
+                i = j + 1
+                continue
+        out.append(main[i])
+        i += 1
+    main = "".join(out)
+
+    # 2. losse links in een zin
     def repl(m):
         label, href = m.group(1), m.group(2)
-        if href.startswith("http") and href not in seen:
-            seen.add(href)
-            refs.append((label, href))
-        return label if href.startswith("http") else m.group(0)
+        note = ref_label(label, href, lang)
+        return label + marker(f"[{note}]({href})")
 
-    main = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", repl, main)
-    return main.rstrip() + "\n", refs, src.strip()
+    main = LINK_RE.sub(repl, main)
+
+    # 3. nummeren in volgorde van voorkomen
+    order = [int(n) for n in re.findall(r"FNREF(\d+)FNEND", main)]
+    renum = {old: new for new, old in enumerate(order, 1)}
+    main = re.sub(r"FNREF(\d+)FNEND", lambda m: f"FNREF{renum[int(m.group(1))]}FNEND", main)
+    notes = [notes[old - 1] for old in order]
+    return main.rstrip() + "\n", notes, src.strip()
 
 
-def refs_box(refs, src, lang):
-    if not refs and not src:
+def inline_md(s):
+    return re.sub(r"\A<p>(.*)</p>\Z", r"\1", md(s).strip(), flags=re.S)
+
+
+def with_footnote_refs(html_text, lang):
+    label = T[lang]["note"]
+    return re.sub(r"FNREF(\d+)FNEND", lambda m: (
+        f'<sup class="fn-ref"><a href="#fn-{m.group(1)}" id="fnref-{m.group(1)}" '
+        f'aria-label="{label} {m.group(1)}">{m.group(1)}</a></sup>'), html_text)
+
+
+def refs_box(notes, src, lang):
+    if not notes and not src:
         return ""
     t = T[lang]
     out = [f'<details class="refs"><summary>{t["refs"]}</summary><div class="refs-body">']
+    if notes:
+        items = "".join(
+            f'<li id="fn-{n}">{inline_md(note)} '
+            f'<a class="fn-back" href="#fnref-{n}" aria-label="{t["back_to_text"]} {n}">↩</a></li>'
+            for n, note in enumerate(notes, 1))
+        out.append(f'<p class="refs-title">{t["notes"]}</p><ol class="footnotes">{items}</ol>')
     if src:
+        out.append(f'<p class="refs-title">{t["sources"]}</p>')
         out.append(md(re.sub(r'(?<![<(])(https?://\S+)', r'<\1>', src)))
-    if refs:
-        names = {"nl": ("Overweging", "Artikel", "Verordening (EU) 2025/327"),
-                 "en": ("Recital", "Article", "Regulation (EU) 2025/327")}[lang]
-
-        def label(l, h):
-            m = re.search(r"#(rct|art)_(\d+)$", h)
-            if m:
-                return f"{names[0] if m.group(1) == 'rct' else names[1]} {m.group(2)}"
-            return names[2] if "eur-lex" in h else l[0].upper() + l[1:]
-        items = "".join(f'<li><a href="{esc(h)}">{esc(label(l, h))}</a></li>' for l, h in refs)
-        out.append(f'<ul class="refs-links">{items}</ul>')
     out.append("</div></details>")
     return "".join(out)
 
@@ -493,8 +547,8 @@ def build_writing(lang):
     <h1>{esc(a['title'])}</h1>
     <p class="byline">Robin Harderwijk Clarence · <time datetime="{a['date'].isoformat()}">{fmt_date(a['date'], lang)}</time></p>
   </header>
-  {md(split_article(a['body'])[0])}
-  {refs_box(*split_article(a['body'])[1:], lang)}
+  {with_footnote_refs(md(split_article(a['body'], lang)[0]), lang)}
+  {refs_box(*split_article(a['body'], lang)[1:], lang)}
   <p class="more"><a href="{url(path)}">← {t['back']}</a></p>
 </article>
 </div>"""
