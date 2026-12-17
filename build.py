@@ -508,7 +508,7 @@ def build_page(lang, fname):
   <button type="submit">{t['send']}</button>
   <div class="small">{md(t['form_note'])}</div>
 </form>
-<script src="https://web3forms.com/client/script.js" async defer></script>"""
+<script src="{url('js/formulier.js')}" defer></script>"""
         else:
             li = f' <a href="{esc(CONF["linkedin"])}">LinkedIn →</a>' if CONF.get("linkedin") else ""
             extra = f'<p class="notice">{esc(t["form_off"])}{li}</p>'
