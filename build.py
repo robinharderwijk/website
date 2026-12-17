@@ -436,8 +436,8 @@ def build_page(lang, fname):
     noindex = meta.get("noindex") == "true" or key in UNLISTED
 
     if key == "home":
-        recent = article_list(ARTICLES[lang], lang, 3)
-        recent_html = (f'<section class="recent"><h2>{t["recent"]}</h2>{recent}'
+        recent = article_list(ARTICLES[lang], lang, 2)
+        recent_html = (f'<section class="recent" aria-labelledby="recent-h"><h2 id="recent-h">{t["recent"]}</h2>{recent}'
                        f'<p class="more"><a href="{url(PATHS["writing"][lang])}">{t["all_writing"]} →</a></p></section>'
                        if recent else "")
         content = f"""<div class="wrap">
@@ -449,7 +449,7 @@ def build_page(lang, fname):
   {portrait_img(lang)}
 </section>
 <div class="home-grid">
-  <div class="prose">{md(body)}{recent_html}</div>
+  <div class="prose">{recent_html}{md(body)}</div>
   <aside class="sidebar">{home_aside(lang)}</aside>
 </div>
 </div>"""
