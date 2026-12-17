@@ -209,7 +209,7 @@ def split_article(body, lang):
 
     # 0. werknotities weg; markdown-voetnoten ([^1] met "[^1]: tekst") omzetten
     main = re.split(r"\n##\s+(?:Werknotities|Working notes)[^\n]*\n", main, maxsplit=1)[0]
-    mm = re.split(r"\n(?:---\n+)?##\s+(?:Noten|Notes)\s*\n", main, maxsplit=1)
+    mm = re.split(r"\n(?:---\n+)?##\s+(?:Noten|Notes)\s*\n|\n---\n+(?=\[\^1\]:)", main, maxsplit=1)
     md_defs = {}
     if len(mm) == 2:
         main = mm[0].rstrip()
