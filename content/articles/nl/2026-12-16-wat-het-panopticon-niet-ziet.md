@@ -1,0 +1,64 @@
+---
+title: Wat het panopticon niet ziet
+description: Het panopticon laat zien wat zichtbaarheid met mensen doet, maar zwijgt over wie onzichtbaar blijft. Over de prijs van niet-delen in de zorg.
+translation: panopticon-cannot-see
+---
+
+In Arnhem, Breda en Haarlem staan koepels van gevangenissen die doen denken aan het ontwerp dat Jeremy Bentham in 1791 publiceerde.[^1] In het hart van elke koepel staat een toren, en daaromheen ligt, in een wijde ring, de ene cel naast de andere. Vanuit de toren valt iedere gevangene te overzien, terwijl de gevangene zelf nooit weet of er werkelijk iemand kijkt, en juist daardoor zou hij zich gedragen alsof het oog van de bewaker altijd op hem rust. Michel Foucault maakte van dat gebouw in *Surveiller et punir* (1975)[^2] het zinnebeeld van een hele samenleving, waarin macht het diepst doordringt wanneer mensen zichtbaar zijn en zich daarvan bewust zijn. Een halve eeuw later is het panopticon de vanzelfsprekende metafoor van het debat over data geworden. Wie spreekt over het verzamelen van gegevens, hoeft de toren niet eens te noemen; bij een belezen publiek rijst hij vanzelf op.
+
+Ook over gezondheidsgegevens wordt graag in de schaduw van die toren gedacht. Het beeld vertelt veel over wat zichtbaarheid met mensen doet, maar zwijgt over wie onzichtbaar blijft, en dat zijn in de zorg zelden willekeurige mensen.
+
+## Een frame met een lange arm
+
+Dat het panopticon ons denken over gegevens zo sterk beheerst, is geen indruk van een buitenstaander. De wetenschappers die toezicht bestuderen, hebben het zelf vastgesteld. In een veelgeciteerd artikel uit 2000 constateerden de criminologen Kevin Haggerty en Richard Ericson dat hun vakgebied in de ban was geraakt van twee beelden, Orwells Big Brother en Foucaults toren, en ze zochten nadrukkelijk naar een uitweg.[^3] Zes jaar later verscheen een bundel die die worsteling al in de titel meedraagt: *Theorizing Surveillance: The Panopticon and Beyond*.[^4] In de wetenschap is men dus al geruime tijd bezig het panopticon voorbij te denken, maar waar het om gezondheid gaat, is de toren nooit uit het zicht verdwenen. De medisch socioloog David Armstrong beschreef de opkomst van wat hij *surveillance medicine* noemde, een geneeskunde die gezonde bevolkingen voortdurend in de gaten houdt,[^5] en dertig jaar later lezen onderzoekers de datagedreven zorg nog altijd in termen van biomacht en de medische blik, nu als *networked biopower*.[^6]
+
+## Wat het frame goed ziet
+
+Een tegenstander verdient zijn sterkste versie. Foucault liet zien dat registreren ook normeren is: een dossier beschrijft een patiënt, en legt in dezelfde beweging vast wat normaal is, welke waarden gezond heten, welke afwijkingen zorg verdienen en wie tot een risicogroep behoort. In *La volonté de savoir* (1976)[^7] en in de colleges die hij datzelfde jaar gaf, volgde hij hoe die macht zich over de bevolking als geheel uitstrekte. De oude vorst bezat het recht te beschikken over leven en dood en liet zijn onderdanen verder met rust; de moderne staat neemt het leven zelf ter hand, met statistiek, hygiëne en volksgezondheid. Foucault ving die omslag in een formule die blijft nagalmen: de soeverein deed sterven en liet leven, de biomacht doet leven en laat sterven.[^8]
+
+Wie met die blik naar de Europese ruimte voor gezondheidsgegevens kijkt, ziet precies die macht groeien, en niet ten onrechte. Wie zorggegevens hergebruikt voor onderzoek en beleid, oefent biomacht uit in de meest letterlijke zin van het woord. Als voorstander van hergebruik moet je dat niet weg willen praten. Juist wie het toegeeft, ziet waar het frame tekortschiet.
+
+## De helft die buiten beeld blijft
+
+Foucaults formule heeft twee helften, ondanks dat het debat er veelal maar één bestrijkt. Het doen leven, met al het tellen, meten en ingrijpen dat daarbij hoort, trekt alle aandacht, terwijl het laten sterven zich voltrekt op de plekken waar niemand kijkt. Wie niet in de gegevens voorkomt, valt buiten de zorg die op die gegevens wordt gebouwd, en ondergaat zo een vorm van macht die zich nergens als onderdrukking aandient en daarom ook nergens als zodanig wordt opgemerkt.
+
+Dat is meer dan een woordspel. Onderzoekers van het Nivel brachten in 2023 alle studies in kaart die twee wegen vergeleken om routinematig vastgelegde zorggegevens voor onderzoek te gebruiken: mensen vooraf om toestemming vragen, of hun de gelegenheid geven bezwaar te maken.[^9] Het treffendste getal kwam uit de enige studie die beide naast elkaar legde. Bij toestemming vooraf deed 21 procent mee, bij een bezwaarregeling 95,6 procent. Veelzeggender dan de omvang is echter wie er overbleef, want in de studies met toestemming vooraf waren de deelnemers vaker man, hoger opgeleid en beter betaald. Onderzoek op zo'n groep levert kennis op over mensen die het al relatief goed hebben, en op diezelfde kennis rusten vervolgens richtlijnen, voorspellingsmodellen en budgetten. Ook een bezwaarregeling is niet onschuldig: in Engeland had begin 2024 5,4 procent van de patiënten bezwaar gemaakt, met grote verschillen naar leeftijd, geslacht en regio.[^10] Toch is het gat dat zo ontstaat slechts een fractie van wat toestemming vooraf kan openlaten.
+
+Daarin schuilt de prijs van niet-delen, een prijs die zich slecht laat aanwijzen. Het onderzoek dat niet is gedaan, de diagnose die een jaar te laat kwam en de groep die in een richtlijn ontbreekt, worden niet gezien. Het gevaar van zichtbaarheid heeft een gebouw en een gezicht gekregen, met een toren, een bewaker en een cel. Voor het gevaar van onzichtbaarheid bestaat zo'n beeld niet, en zo blijft het, net als de mensen die het treft, buiten beeld.
+
+## Foucault tegen de foucaultianen
+
+Dit is waar het frame zich tegen zichzelf keert. Foucault zelf waarschuwde ervoor om in macht alleen het negatieve te zien, alleen wat uitsluit, onderdrukt en verbergt. Macht brengt ook voort, schreef hij in *Surveiller et punir*; ze maakt werkelijkheid.[^11] Wie zich op Foucault beroept om zoveel mogelijk af te schermen, leest hem dus op precies de manier waartegen hij zelf waarschuwde. Afscherming oogt als een stap terug uit het machtsspel, terwijl ook zij een vorm van macht is: de stille beslissing wie er niet gezien zal worden.
+
+Daar komt bij dat Foucault nooit een maatstaf heeft willen geven om goed gebruik van slecht gebruik te scheiden. Hij zei het zelf: "Mijn punt is niet dat alles slecht is, maar dat alles gevaarlijk is."[^12] Voor een criticus is dat een vruchtbare houding, omdat ze hem telkens opnieuw tot onderzoek dwingt. Voor beleid, dat nu eenmaal moet kiezen, biedt ze geen houvast. Wie Foucault toch laat kiezen, legt hem een vraag voor die hij bewust openliet, en het antwoord dat dan klinkt, luidt bijna altijd: niet doen. Zo wordt afscherming de stilzwijgende standaard, en wie voor die standaard kiest, hoeft zijn keuze nooit te verantwoorden.
+
+## Waar de maatstaf vandaan moet komen
+
+Omdat de filosofie die maatstaf niet levert, zal hij uit het bestuur moeten komen, en Engeland laat zien hoe dat kan. In 2022 adviseerde Ben Goldacre de Britse regering om gezondheidsgegevens voor onderzoek voortaan alleen beschikbaar te stellen in beveiligde onderzoeksomgevingen.[^13] De gegevens verlaten die omgeving niet; de onderzoeker komt naar de gegevens toe, en elke analyse die hij uitvoert, wordt vastgelegd. Zo blijft zichtbaar wie de gegevens gebruikt, met welk doel en met welke uitkomst.
+
+In zo'n stelsel keert het panopticon zich binnenstebuiten: wat in de toren gebeurt, ligt open voor wie erbuiten staat. Het toezicht verschuift van de burger wiens gegevens het zijn naar degene die ze gebruikt. Misbruik valt dan op te sporen en te bestraffen, terwijl de opbrengst van goede gegevens behouden blijft. Afscherming vermag geen van beide: ze verhindert het gebruik dat iets oplevert en hult het misbruik dat toch plaatsvindt in duisternis.
+
+Dat vraagt om een afweging die het Nederlandse debat zelden maakt. Bij elke vorm van hergebruik hoort de vraag wat dat gebruik kan kosten, en daarnaast, met dezelfde ernst, de vraag wat het kost om de gegevens te laten liggen, en wie die rekening betaalt. Wie alleen de eerste vraag stelt, houdt niet-delen al snel voor voorzichtigheid, terwijl het slechts de uitkomst is van een rekensom waarvan de helft ontbreekt.
+
+## Buiten het blikveld van de toren
+
+Benthams koepel rustte op een bewaker die alles zag en zelf onzichtbaar bleef, maar Bentham wilde de deuren van zijn toren zelf al wijd openzetten voor wat hij "het grote open comité van het tribunaal der wereld" noemde.[^14] Een goed stelsel voor gezondheidsgegevens maakt van die vaak vergeten helft van zijn ontwerp de hoofdzaak: wie gegevens gebruikt, staat in het licht en legt verantwoording af, en wie zorg nodig heeft, komt in de gegevens voor. Foucault heeft ons geleerd te zien wat de toren aanricht bij de mensen in de cellen. Het wordt tijd dat we ook leren zien wie buiten het blikveld van de toren valt, want ook hun wordt iets aangedaan, alleen houdt niemand het bij.
+
+---
+
+## Noten
+
+[^1]: J. Bentham, *Panopticon; or, The Inspection-House*, Dublin/Londen, 1791. De brieven die de kern vormen schreef Bentham in 1786–1787 tijdens een verblijf bij zijn broer Samuel in Rusland; het principe van de centrale inspectie ging op Samuel terug. Zie UCL, "The Panopticon", https://www.ucl.ac.uk/engage/museums-collections/auto-icon-jeremy-bentham/panopticon. Over de koepelgevangenissen van J.F. Metzelaar in Arnhem en Breda (1886) en die van zijn zoon in Haarlem (1901): S. Ticheloven, "De koepelgevangenissen van J.F. Metzelaar (1886). Een onderzoek naar de herkomst van de ronde vorm", *Bulletin KNOB* 105 (2006) 1-2, https://doi.org/10.7480/knob.105.2006.1-2.190. Ticheloven betoogt dat de ronde vorm minder aan het panopticon-ideaal ontleend is dan aan de wens dat gevangenen vanuit hun cel een kerkdienst konden volgen.
+[^2]: M. Foucault, *Surveiller et punir. Naissance de la prison*, Parijs: Gallimard, 1975, deel III, hoofdstuk 3, "Le panoptisme".
+[^3]: K.D. Haggerty en R.V. Ericson, "The surveillant assemblage", *British Journal of Sociology* 51 (2000) 4, p. 605–622, https://doi.org/10.1080/00071310020015280.
+[^4]: D. Lyon (red.), *Theorizing Surveillance: The Panopticon and Beyond*, Cullompton: Willan, 2006.
+[^5]: D. Armstrong, "The rise of surveillance medicine", *Sociology of Health & Illness* 17 (1995) 3, p. 393–404, https://doi.org/10.1111/1467-9566.ep10933329.
+[^6]: T. Ashuri en R. van Voorst, "Networked biopower: personalized healthcare in a datafied world", *Information, Communication & Society* 28 (2025) 13, p. 2341–2358, https://pure.uva.nl/ws/files/271805766/Networked_biopower.pdf.
+[^7]: M. Foucault, *Histoire de la sexualité I. La volonté de savoir*, Parijs: Gallimard, 1976, deel V, "Droit de mort et pouvoir sur la vie".
+[^8]: M. Foucault, *Il faut défendre la société. Cours au Collège de France 1975–1976*, Parijs: Gallimard/Seuil, 1997, college van 17 maart 1976 ("faire vivre et laisser mourir"); vgl. *La volonté de savoir*, deel V.
+[^9]: Y. de Man, Y. Wieland-Jorna, B. Torensma, K. de Wit, A.L. Francke, M.G. Oosterveld-Vlug en R.A. Verheij, "Opt-In and Opt-Out Consent Procedures for the Reuse of Routinely Recorded Health Data in Scientific Research and Their Consequences for Consent Rate and Consent Bias: Systematic Review", *Journal of Medical Internet Research* 25 (2023), e42131, https://www.jmir.org/2023/1/e42131.
+[^10]: J. Tazare e.a., "NHS national data opt-outs: trends and potential consequences for health data research", *BJGP Open* 8 (2024) 3, https://bjgpopen.org/content/8/3/BJGPO.2024.0020.
+[^11]: Foucault, *Surveiller et punir*, deel III, slot van hoofdstuk 2 ("le pouvoir produit; il produit du réel").
+[^12]: M. Foucault, "On the Genealogy of Ethics: An Overview of Work in Progress" (interview met H.L. Dreyfus en P. Rabinow, 1983), in: *Ethics: Subjectivity and Truth* (Essential Works of Foucault 1954–1984, dl. 1), red. P. Rabinow, New York: The New Press, 1997, p. 256. Oorspronkelijk: "My point is not that everything is bad, but that everything is dangerous, which is not exactly the same as bad." Vertaling auteur.
+[^13]: B. Goldacre e.a., *Better, broader, safer: using health data for research and analysis*, Department of Health and Social Care, april 2022, https://www.gov.uk/government/publications/better-broader-safer-using-health-data-for-research-and-analysis.
+[^14]: J. Bentham, *Panopticon; or, The Inspection-House*, 1791, brief VI ("Advantages of the plan"): "thrown wide open to the body of the curious at large – the great open committee of the tribunal of the world". Vertaling auteur. Foucault citeert de passage zelf in *Surveiller et punir* ("grand comité du tribunal du monde"); zie J. Semple, "Foucault and Bentham: a defence of panopticism", *Utilitas* 4 (1992) 1, p. 105–120, https://doi.org/10.1017/S0953820800004234.
