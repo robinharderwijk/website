@@ -8,10 +8,3 @@
 # venue = "iBestuur"
 # url = "https://..."
 # lang = "nl"               # nl of en: taal van het stuk zelf
-
-[[item]]
-date = 2026-12-01
-kind = "artikel"
-title = "Lorem ipsum dolor sit amet"
-venue = "Consectetur adipiscing"
-lang = "nl"

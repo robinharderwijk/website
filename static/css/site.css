@@ -330,9 +330,34 @@ form.contact button:hover { filter: brightness(1.12); }
 .refs-body ul { margin: 0 0 1rem; }
 .refs-body p { margin: 0 0 .8rem; }
 .refs-body li { overflow-wrap: anywhere; }
-.refs-links { columns: 2 14rem; column-gap: 2rem; }
-.refs-links li { break-inside: avoid; }
 @media (forced-colors: active) {
   .refs summary::after { color: ButtonText; }
   .refs summary:focus-visible { outline-color: Highlight; }
 }
+
+/* ---------- voetnoten ---------- */
+.fn-ref { font-size: .7em; line-height: 0; vertical-align: super; margin-left: .08em; }
+.fn-ref a { text-decoration: none; font-variant-numeric: lining-nums; padding: 0 .1em; }
+.fn-ref a:hover, .fn-ref a:focus-visible { text-decoration: underline; }
+.refs-title { font-variant-caps: all-small-caps; letter-spacing: .08em; color: var(--muted); margin: .6rem 0 .4rem !important; }
+.footnotes { margin: 0 0 1.2rem; }
+.footnotes li:target { background: var(--accent-soft); }
+.fn-back { text-decoration: none; margin-left: .2em; }
+:target { scroll-margin-top: 1.5rem; }
+.fn-ref a[aria-expanded="true"] { background: var(--accent); color: var(--paper, #faf7f2); border-radius: 2px; }
+.fn-pop {
+  display: block; position: relative; margin: .7rem 0 .9rem; padding: .75rem 2.4rem .8rem 1rem;
+  border-left: 3px solid var(--ornament); background: var(--accent-soft);
+  font-size: .92rem; line-height: 1.5;
+}
+.fn-pop-num { font-variant-numeric: lining-nums; color: var(--accent); margin-right: .55em; font-weight: 600; }
+.fn-pop-close {
+  position: absolute; top: .35rem; right: .45rem; width: 1.8rem; height: 1.8rem;
+  border: 0; background: transparent; color: var(--ink); font-size: 1.2rem; line-height: 1; cursor: pointer;
+}
+.fn-pop-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (forced-colors: active) {
+  .fn-pop { border: 1px solid CanvasText; border-left-width: 3px; }
+  .fn-ref a[aria-expanded="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+}
+@media print { .fn-pop { display: none; } }
