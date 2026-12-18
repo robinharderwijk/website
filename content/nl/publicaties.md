@@ -6,4 +6,4 @@ description: Artikelen van Robin Harderwijk Clarence in vakmedia, lezingen, pane
 
 Hier staan mijn bijdragen buiten deze site: artikelen in vakmedia, lezingen, panels en gastcolleges.
 
-Voor uitnodigingen voor een lezing, panel of gastcollege kunt u het [contactformulier](/contact/) gebruiken.
+Wilt u mij uitnodigen voor een lezing, panel of gastcollege, dan kunt u het [contactformulier](/contact/) gebruiken.
